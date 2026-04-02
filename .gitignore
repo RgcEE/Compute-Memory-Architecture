@@ -1,0 +1,73 @@
+# =============================================================================
+# Vivado Generated Directories
+# =============================================================================
+
+# Build outputs (synthesis, implementation)
+*.runs/
+
+# Project cache
+*.cache/
+
+# Hardware manager
+*.hw/
+
+# IP user files (auto-generated)
+*.ip_user_files/
+
+# Simulation generated outputs
+*.sim/
+
+# Vivado scratch directory
+.Xil/
+NA/
+
+# =============================================================================
+# Vivado Generated Files
+# =============================================================================
+
+# Journal and log files
+*.jou
+*.log
+*.str
+vivado_*.backup.*
+
+# Design checkpoints (large binary, regenerable)
+*.dcp
+
+# Bitstream and programming files
+*.bit
+*.mcs
+*.ltx
+*.prm
+
+# Reports (regenerable)
+*.rpt
+*.rpx
+*.pb
+
+# Run state / status files
+*.rst
+*.vdi
+
+# Webtalk / telemetry
+*.wdf
+*.wpc
+*.xml
+webtalk*.html
+webtalk*.tcl
+
+# =============================================================================
+# Keep — Design Sources
+# =============================================================================
+# These are tracked: .sv, .v, .vhd, .xdc, .xpr, .wcfg, .vcd, .tcl (user scripts)
+# Waveform .wdb files inside *.sim/ are excluded above (auto-generated).
+# Save waveform configs (.wcfg) or export to VCD to version-control waveforms.
+
+# =============================================================================
+# OS / Editor Noise
+# =============================================================================
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp
+*.swo
